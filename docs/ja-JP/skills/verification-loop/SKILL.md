@@ -1,3 +1,9 @@
+---
+name: verification-loop
+description: Claude Codeセッション向けの包括的な検証システム。
+origin: ECC
+---
+
 # 検証ループスキル
 
 Claude Codeセッション向けの包括的な検証システム。

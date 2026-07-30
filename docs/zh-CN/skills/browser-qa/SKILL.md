@@ -1,3 +1,9 @@
+---
+name: browser-qa
+description: 使用浏览器自动化，在功能部署后执行视觉测试与 UI 交互验证。
+origin: ECC
+---
+
 # Browser QA — 自动化视觉测试与交互验证
 
 ## When to use

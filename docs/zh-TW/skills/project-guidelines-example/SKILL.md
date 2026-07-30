@@ -1,3 +1,8 @@
+---
+name: project-guidelines-example
+description: 專案特定技能的範例。使用此作為你自己專案的範本。
+---
+
 # 專案指南技能（範例）
 
 這是專案特定技能的範例。使用此作為你自己專案的範本。
